@@ -1,0 +1,6 @@
+.venv/
+.vscode/
+backend/.env
+frontend/node_modules/
+frontend/dist/
+E3.log
